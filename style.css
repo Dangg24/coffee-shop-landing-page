@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(./image/coffe-background.jpg);
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    gap: 5px;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    margin-left: 100px;
+    margin-right: 70px;
+}
+
+.logo {
+    font-size: 40px;
+}
+
+.logo-icon {
+    margin-right: 10px;
+}
+
+.nav-a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 20px;
+}
+/* Navbar */
+
+.hero-image-container {
+    display: flex;
+    gap: 5px;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+/* Hero */
+.Hero {
+    margin-top: 50px;
+    text-align:justify;
+    padding-left: 100px;
+    width: 500px;
+}
+
+.Hero > h1 {
+    font-size: 4rem;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.Hero > h2 {
+    font-size: 2rem;
+    font-family: "Libre Baskerville", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.Hero > p {
+    font-size: 20px;
+}
+
+.btn {
+    padding: 10px;
+    color: whitesmoke;
+    border-style: none;
+    border-radius: 10px;
+    font-size: 25px;
+    background-color: transparent;
+    border: 4px solid white;
+}
+
+.btn:hover {
+    background-color: azure;
+    color: black;
+}
+
+.btn1 {
+    margin-right: 5px;
+}
+
+/* Image */
+
+.Image {
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero-image-container {
+        display: block;
+        text-align: center;
+    }
+
+    .Hero > h1 {
+        font-size: 2rem;
+    }
+
+    .Hero > h2 {
+        font-size: 30px;
+    }
+
+    .Hero > p {
+        font-size: 15px;
+    }
+
+    .btn {
+        font-size: 15px;
+    }
+}
